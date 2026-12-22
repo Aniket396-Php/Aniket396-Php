@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Aniket Jadhav
+# Hi there , I'm Aniket Jadhav
 
 ### Aspiring AI/ML Software Engineer | Generative AI | Agentic AI | Backend Development
 
