@@ -1,6 +1,6 @@
 # Hi there , I'm Aniket Jadhav
 
-### Aspiring AI/ML Software Engineer | Generative AI | Agentic AI | Backend Development
+### Aspiring AI/ML Software Engineer | Generative AI | Agentic AI | AI Backend Development
 
 I'm an aspiring AI/ML Software Engineer passionate about building intelligent applications, LLM-powered systems, Agentic AI workflows, and AI-driven automation solutions.
 
